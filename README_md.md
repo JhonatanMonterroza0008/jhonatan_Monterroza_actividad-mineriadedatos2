@@ -12,7 +12,7 @@ Este repositorio entrega un **dashboard en Streamlit** (`app.py`) para analizar 
 app.py
 requirements.txt
 README.md
-EDA_colab.ipynb
+EDA_colab(3).ipynb
 data/
   └─ university_student_data.csv
 ```
@@ -75,6 +75,6 @@ numpy
 
 ## Enlaces de entrega
 - **Repositorio GitHub:** https://github.com/JhonatanMonterroza0008/jhonatan_Monterroza_actividad-mineriadedatos/blob/main/app.py
-- **App en Streamlit Cloud:** 
+- **App en Streamlit Cloud:** https://jhonatanmonterrozaactividad-mineriadedatos2-apa4hrzbcuyvnaojk7.streamlit.app/
 
 ---
